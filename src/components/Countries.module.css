@@ -1,0 +1,10 @@
+.countryBox {
+  display: flex;
+  gap: 1.5em;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 3em;
+  
+}

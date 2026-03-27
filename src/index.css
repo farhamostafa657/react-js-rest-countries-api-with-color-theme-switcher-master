@@ -1,0 +1,20 @@
+:root {
+  --Blue-900-Dark-Mode-Elements: hsl(209, 23%, 22%);
+  --Blue-950Dark-Mode-Background: hsl(207, 26%, 17%);
+  --Grey-950Light-Mode-Text: hsl(200, 15%, 8%);
+  --Grey-400Light-Mode-Input: hsla(0, 20%, 84%, 0.952);
+  --Grey-50Light-Mode-Background: hsl(0, 0%, 99%);
+  --WhiteDark-Mode-Text-Light-Mode-Elements: hsl(0, 100%, 100%);
+  --Focus:hsla(0, 27%, 92%, 0.952);
+}
+
+.light-mode {
+  --Blue-900-Dark-Mode-Elements: white;
+  --Blue-950Dark-Mode-Background: hsl(0, 0%, 98%);
+  --WhiteDark-Mode-Text-Light-Mode-Elements: black;
+}
+
+body {
+  background-color: var(--Blue-950Dark-Mode-Background);
+  font-family: "Nunito Sans", sans-serif;
+}

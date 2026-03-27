@@ -1,0 +1,38 @@
+.filterButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  background-color: var(--Blue-900-Dark-Mode-Elements);
+  border: none;
+  padding: 1em;
+  border-radius: 0.4em;
+  position: relative;
+  cursor: pointer;
+}
+
+.filterButton span {
+  color: var(--WhiteDark-Mode-Text-Light-Mode-Elements);
+}
+
+.options {
+  position: absolute;
+  background-color: var(--Blue-900-Dark-Mode-Elements);
+  color: var(--WhiteDark-Mode-Text-Light-Mode-Elements);
+  padding: 0.1em 1em;
+  margin-top: 0.3em;
+  border-radius: 0.4em;
+  width: 6.9em;
+  
+}
+
+.options p {
+  cursor: pointer;
+}
+
+.options p:hover {
+  background-color: var(--Grey-400Light-Mode-Input);
+  border-radius: 0.4em;
+  padding: 0.2em;
+  width: 100%;
+}

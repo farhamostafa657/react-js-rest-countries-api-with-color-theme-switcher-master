@@ -1,0 +1,40 @@
+.headerBox {
+  width: 100vw;
+  height: 3em;
+  position: fixed;
+  background-color: var(--Blue-900-Dark-Mode-Elements);
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+.headreWords {
+  margin-left: 2em;
+  color: var(--WhiteDark-Mode-Text-Light-Mode-Elements);
+}
+
+.darkMode {
+  border: none;
+  background-color: transparent;
+  margin-right: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  font-size: 14px;
+  color: var(--WhiteDark-Mode-Text-Light-Mode-Elements);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .headerBox {
+    padding: 0 1em;
+  }
+
+  .headreWords {
+    font-size: 14px;
+  }
+}

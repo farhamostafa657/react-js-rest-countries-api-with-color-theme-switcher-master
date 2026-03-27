@@ -1,0 +1,20 @@
+.container {
+  margin-top: 5em;
+}
+
+.searchFilterBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 3em;
+  
+}
+
+
+@media (max-width: 768px) {
+  .searchFilterBox {
+    flex-direction: column;
+    gap: 1em;
+    align-items: stretch;
+  }
+}
